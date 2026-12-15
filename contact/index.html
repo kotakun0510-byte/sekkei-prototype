@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>初回相談のお問い合わせ｜○○設計室（仮）</title>
+<meta name="description" content="○○設計室（仮）への初回相談の申し込みフォーム。氏名、メール、相談種別、相談内容を入力して送信できます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="icon" type="image/png" href="../images/favicon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/data.js" defer></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body data-base="../" class="page-contact">
+<div class="layout">
+<aside class="side-nav">
+    <a class="logo" href="../index.html"><img class="logo-img" src="../images/logo.webp" alt="○○設計室（仮）" width="640" height="152"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="メニュー"><span class="menu-line"></span><span class="menu-line"></span><span class="menu-line"></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="主な案内">
+      <ul>
+        <li><a href="../index.html">トップ</a></li>
+        <li><a href="../works/index.html">設計実績</a></li>
+        <li><a href="../flow/index.html">設計の流れと設計料</a></li>
+        <li><a href="../about/index.html">事務所案内</a></li>
+        <li class="nav-contact"><a href="index.html">初回相談</a></li>
+        <li class="nav-privacy"><a href="../privacy/index.html">プライバシーポリシー</a></li>
+      </ul>
+      <p class="nav-copy">© 2026 <span data-office="name">○○設計室（仮）</span></p>
+    </nav>
+    <div class="header-contact"><div class="side-info"><p data-office-address>〒000-0000 ○○県○○市○○町0-0（仮）</p><p>営業時間 <span data-office="hours">9:00〜18:00（仮）</span></p></div><p class="header-phone"><span class="header-phone-label">お電話でのご相談</span><span class="header-phone-num" data-office="phoneDisplay">000-0000-0000（仮）</span></p><a class="btn btn-primary header-cta" href="index.html#type=new" aria-current="page">初回相談</a></div>
+    <div class="side-legal"><a href="../privacy/index.html">プライバシーポリシー</a><p>© 2026 <span data-office="name">○○設計室（仮）</span></p></div>
+</aside>
+<div class="page-main">
+
+<main>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="現在地">
+      <ol><li><a href="../index.html">トップ</a></li><li aria-current="page">初回相談のお問い合わせ</li></ol>
+    </nav>
+    <div class="page-head">
+      <h1>初回相談のお問い合わせ</h1>
+    </div>
+
+    <div class="form-wrap">
+      <div class="consult-box" style="margin-bottom:32px;">
+        <h2>初回相談で話すこと</h2>
+        <p>・建築予定地のこと（決まっていない場合は、その段階であること）<br>
+        ・ご希望の暮らしと、建物に求めること<br>
+        ・希望する時期と、予算の考え方<br>
+        返信の目安は○営業日以内（仮）です。電話での相談を希望する場合は、代表電話 <span data-office="phoneDisplay">000-0000-0000（仮）</span> へおかけください（仮の番号のため、実際にはつながりません）。</p>
+      </div>
+
+      <form class="contact-form" novalidate>
+        <div class="field">
+          <label for="field-name">氏名<span class="required-mark">必須</span></label>
+          <input type="text" id="field-name" name="name" autocomplete="name" required aria-describedby="error-name">
+          <p class="field-error" id="error-name" data-error-for="field-name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="field-email">メールアドレス<span class="required-mark">必須</span></label>
+          <input type="email" id="field-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="error-email">
+          <p class="field-error" id="error-email" data-error-for="field-email" hidden></p>
+        </div>
+        <div class="field">
+          <label for="field-tel">電話番号<span class="optional-mark">任意</span></label>
+          <input type="tel" id="field-tel" name="tel" autocomplete="tel" inputmode="tel" aria-describedby="error-tel">
+          <p class="field-error" id="error-tel" data-error-for="field-tel" hidden></p>
+        </div>
+        <div class="field">
+          <label for="field-type">相談種別<span class="required-mark">必須</span></label>
+          <select id="field-type" name="type" required aria-describedby="error-type">
+            <option value="">選んでください</option>
+            <option value="new">新築</option>
+            <option value="reform">建て替え・改修</option>
+            <option value="business">事業用</option>
+            <option value="other">その他</option>
+          </select>
+          <p class="field-error" id="error-type" data-error-for="field-type" hidden></p>
+        </div>
+        <div class="field">
+          <label for="field-area">建築予定地のエリア<span class="optional-mark">任意</span></label>
+          <input type="text" id="field-area" name="area" placeholder="例: ○○市" aria-describedby="error-area">
+          <p class="field-error" id="error-area" data-error-for="field-area" hidden></p>
+        </div>
+        <div class="field">
+          <label for="field-timing">希望時期<span class="optional-mark">任意</span></label>
+          <input type="text" id="field-timing" name="timing" placeholder="例: 来年の春ごろ" aria-describedby="error-timing">
+          <p class="field-error" id="error-timing" data-error-for="field-timing" hidden></p>
+        </div>
+        <div class="field">
+          <label for="field-content">相談内容<span class="required-mark">必須</span></label>
+          <textarea id="field-content" name="content" required aria-describedby="error-content"></textarea>
+          <p class="field-error" id="error-content" data-error-for="field-content" hidden></p>
+        </div>
+        <div class="field">
+          <div class="consent">
+            <div class="consent-row">
+              <input type="checkbox" id="field-consent" name="consent" required aria-describedby="error-consent">
+              <label for="field-consent" style="font-weight:400;">個人情報の取扱いに同意します<span class="required-mark">必須</span></label>
+            </div>
+            <p class="consent-note">入力いただいた情報は、初回相談への返信のためにだけ使います。詳しくは<a href="../privacy/index.html" target="_blank" rel="noopener">プライバシーポリシー</a>（下書き）をご覧ください。</p>
+          </div>
+          <p class="field-error" id="error-consent" data-error-for="field-consent" hidden></p>
+        </div>
+        <button class="btn btn-primary form-submit" type="submit">送信する</button>
+        <p class="field-error" id="error-submit" hidden></p>
+        <p class="fee-note">※ この試作では、送信すると制作者側の受信アドレスへ送られます。</p>
+      </form>
+
+      <div class="form-done" hidden>
+        <h2 tabindex="-1">申し込みを受け付けました</h2>
+        <p>初回相談の申し込みありがとうございました。内容を確認し、○営業日以内（仮）を目安に、入力いただいたメールアドレスへ返信します。</p>
+        <p>返信が届かない場合は、迷惑メールフォルダの確認と、代表電話 <span data-office="phoneDisplay">000-0000-0000（仮）</span> への連絡をお願いします（仮の番号のため、実際にはつながりません）。</p>
+        <div class="links">
+          <a class="btn" href="../index.html">トップへ戻る</a>
+          <a class="btn" href="../works/index.html">設計実績を見る</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="height:64px;"></div>
+</main>
+
+</div>
+</div>
+<div class="mobile-bar"><p class="mobile-phone"><span class="mobile-phone-label">お電話でのご相談</span><span class="mobile-phone-num" data-office="phoneDisplay">000-0000-0000（仮）</span></p><a class="btn btn-primary mobile-cta" href="index.html#type=new">初回相談を申し込む</a></div>
+<button type="button" class="pagetop" data-slot="pagetop" aria-label="ページの先頭へ戻る"><span class="pagetop-arrow" aria-hidden="true"></span></button>
+</body>
+</html>
